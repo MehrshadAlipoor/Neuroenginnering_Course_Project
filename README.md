@@ -33,6 +33,7 @@ To validate the model's neuroscientific plausibility, we implemented **Integrate
 
 ---
 
+
 ## 📊 Results
 
 ### Baseline & Dimensionality Reduction Models
@@ -44,8 +45,3 @@ To validate the model's neuroscientific plausibility, we implemented **Integrate
 | Transformer + ROI | 0.40 | 0.43 |
 | Auto Encoder + MLP | 0.39 | 0.43 |
 | BiLSTM + ROI | 0.30 | 0.34 |
-
-### Biologically Inspired Models
-| Architecture | Accuracy | F1 Score (Macro) |
-| :--- | :---: | :---: |
-| **BiGRU** *(Overall Best Model)* | **0
